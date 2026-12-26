@@ -1,16 +1,30 @@
-<img width="1098" height="247" alt="image" src="https://github.com/user-attachments/assets/66fb26d6-0a6b-42fa-9c1e-67abcff73758" />
+<p align="center"><a href="https://sundancer-apps.github.io/real-taskbar/"><img src="images/logo.webp" width="120" alt="Real Taskbar logo"></a></p>
+<h1 align="center">Real Taskbar</h1>
+<p align="center">Live readings from your PC, right on the Windows taskbar.</p>
+<p align="center"><a href="https://apps.microsoft.com/detail/9n4j8qdjrhqm"><b>Get it from Microsoft Store</b></a> &nbsp;·&nbsp; <a href="https://sundancer-apps.github.io/real-taskbar/">Website</a> &nbsp;·&nbsp; <a href="https://sundancer-apps.github.io/real-taskbar/#privacy">Privacy policy</a></p>
 
-<header><div class="in">
-<svg viewBox="0 0 128 122" aria-hidden="true"><rect x="0" y="54" width="36" height="78" rx="10" fill="#4aa3e8"/><rect x="46" y="0" width="36" height="132" rx="10" fill="#f0f0f0"/><rect x="92" y="28" width="36" height="104" rx="10" fill="#f0544c"/></svg>
-<div><h1>Privacy policy for Real&nbsp;Taskbar</h1><p>Published by SunDancer. Last updated 26 December 2026.</p></div>
-</div></header>
-<main class="in">
-<p class="lead">Real Taskbar does not collect, store or share personal information.</p>
-<section><h2>What the app reads</h2><div><p>Technical readings from your own PC, such as network speed, CPU and GPU load, memory use, temperatures, fan speeds and disk activity. If you use LibreHardwareMonitor or AIDA64, the app reads their sensor values on the same PC.</p><p>The readings are only used to show them on your taskbar.</p></div></section>
-<section><h2>What the app saves</h2><p>Your settings and a small technical log file. Both stay on your PC and are removed when you uninstall the app.</p></section>
-<section><h2>What the app sends</h2><p>Nothing. The app has no account, no advertising and no analytics, and it does not connect to the internet.</p></section>
-<section><h2>Other companies</h2><p>LibreHardwareMonitor and AIDA64 are made by others and have their own privacy policies. Microsoft may collect information when you get the app from the Microsoft Store; see <a href="https://privacy.microsoft.com/privacystatement">Microsoft's privacy statement</a>.</p></section>
-<img width="1920" height="1080" alt="Screenshot 2 - Settings" src="https://github.com/user-attachments/assets/aadb96f0-9023-49a9-9405-2c98f26ed7df" />
-<img width="1920" height="1035" alt="Screenshot 1 - Taskbar" src="https://github.com/user-attachments/assets/399bd186-7ca8-4630-a06a-0ae736b80249" />
-  <section><h2>Contact</h2><div><p><a href="mailto:sundancer74@outlook.dk">sundancer74@outlook.dk</a></p><p>If you write to us, your email address is only used to answer you.</p></div></section>
-</main></body></html>
+![The Windows desktop with live readings on the left and right side of the taskbar](images/taskbar.webp)
+
+![The settings window, where you choose the readings](images/settings.webp)
+
+## What it does
+
+- Network speed, CPU and GPU load, RAM and VRAM in use
+- Temperatures, fan speeds, MHz and power use from hundreds of sensors
+- Disk icons that light up when a disk is reading or writing
+- Left side, right side or both, on the screen you choose
+- Your own name, icon and color for every reading
+- Hides during full-screen games and videos
+- Dark and light settings window, ten languages
+
+> CPU temperature, fan speeds, clock speeds, power use and disk readings need a separate program that you install yourself: LibreHardwareMonitor (free) or AIDA64. Everything else works without it. GPU readings without it need an NVIDIA graphics card.
+
+## Privacy
+
+Real Taskbar does not collect, store or share personal information. Read the [full privacy policy](https://sundancer-apps.github.io/real-taskbar/#privacy).
+
+## Contact
+
+[sundancer74@outlook.dk](mailto:sundancer74@outlook.dk)
+
+More apps by SunDancer: [Voxling](https://github.com/sundancer-apps/voxling) · [Fnug](https://github.com/sundancer-apps/fnug)
