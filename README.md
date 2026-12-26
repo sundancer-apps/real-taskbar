@@ -10,5 +10,7 @@
 <section><h2>What the app saves</h2><p>Your settings and a small technical log file. Both stay on your PC and are removed when you uninstall the app.</p></section>
 <section><h2>What the app sends</h2><p>Nothing. The app has no account, no advertising and no analytics, and it does not connect to the internet.</p></section>
 <section><h2>Other companies</h2><p>LibreHardwareMonitor and AIDA64 are made by others and have their own privacy policies. Microsoft may collect information when you get the app from the Microsoft Store; see <a href="https://privacy.microsoft.com/privacystatement">Microsoft's privacy statement</a>.</p></section>
-<section><h2>Contact</h2><div><p><a href="mailto:sundancer74@outlook.dk">sundancer74@outlook.dk</a></p><p>If you write to us, your email address is only used to answer you.</p></div></section>
+<img width="1920" height="1080" alt="Screenshot 2 - Settings" src="https://github.com/user-attachments/assets/aadb96f0-9023-49a9-9405-2c98f26ed7df" />
+<img width="1920" height="1035" alt="Screenshot 1 - Taskbar" src="https://github.com/user-attachments/assets/399bd186-7ca8-4630-a06a-0ae736b80249" />
+  <section><h2>Contact</h2><div><p><a href="mailto:sundancer74@outlook.dk">sundancer74@outlook.dk</a></p><p>If you write to us, your email address is only used to answer you.</p></div></section>
 </main></body></html>
